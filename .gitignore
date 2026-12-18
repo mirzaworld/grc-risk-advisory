@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+# Office lock / temp files
+~$*
+*.tmp
+# IDE
+.idea/
+.vscode/
+*.swp
+# Build / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.cer
+*.p12
+*.pfx
+credentials*.json
+# Large media (available on request, not committed)
+*.mp4
+*.mov
+*.pcap
+*.pcapng
