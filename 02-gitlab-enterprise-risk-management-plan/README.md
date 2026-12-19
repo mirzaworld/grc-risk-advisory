@@ -8,7 +8,9 @@
 | **Tools** | draw.io (defense-in-depth topology), Excel (sampling/margin of error, NICE workforce mapping), vendor pricing research, PowerPoint (12-slide executive briefing) |
 | **Frameworks** | NIST SP 800-30, NIST CSF, NIST SP 800-53, ISO/IEC 27001/27002, COBIT, SOX, GLBA, PCI DSS, GDPR, CCPA/CPRA, NICE Framework (SP 800-181), MITRE ATT&CK (detection mapping) |
 
-Full deliverable: [report.md](report.md) (control inventories, vulnerability/threat/risk tables per domain, workforce plan, cost-benefit analysis).
+**Report (PDF, 113 pages):** [gitlab-security-risk-management-plan.pdf](gitlab-security-risk-management-plan.pdf)
+
+Full report: [report.md](report.md) (control inventories, vulnerability/threat/risk tables per domain, workforce plan, cost-benefit analysis).
 Diagram source: [diagrams/gitlab-defense-in-depth-topology.drawio](diagrams/gitlab-defense-in-depth-topology.drawio)
 
 ## Executive summary

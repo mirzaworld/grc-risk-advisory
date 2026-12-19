@@ -8,7 +8,7 @@
 | **Tools** | Excel quantitative risk model (threat/vulnerability matrices, residual-risk and ROI calculations), vendor pricing research (Duo, AWS, Microsoft Marketplace) |
 | **Frameworks** | NIST SP 800-30 Rev. 1, SP 800-37 (RMF), SP 800-53 control families, SP 800-12 (HGA case), FIPS 199/200, FISMA, OMB A-130, Privacy Act of 1974 |
 
-Full deliverable: [report.md](report.md) (~1,800 lines, including the full matrices and worked calculations).
+Full report: [report.md](report.md) (~1,800 lines, including the full matrices and worked calculations).
 
 ## Executive summary
 HGA moves U.S. Government funds to individuals, so payroll integrity and availability are its most important properties. I categorised the system as **FIPS 199 High**, valued nine information assets (total **$380,000**; critical subset A1, A2, A4 and A7 = **$350,000**), and scored ten NIST threat categories against ten vulnerability groups. The **initial modelled asset risk is $1,995,500**. I then costed three treatment strategies. A **response (resilience) strategy** of a redundant server and a mirror site, plus the missing MOT controls, gave the largest risk reduction (**$356,900**) for the smallest budget (**$18,000 a year**), an ROI of **19.8×**. I recommended it as the primary strategy, with prevention controls (2FA, VPN, DMZ) added as budget allows.

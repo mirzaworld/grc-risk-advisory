@@ -1,6 +1,6 @@
 # Security Risk Analysis: Hypothetical Government Agency (HGA)
 
-> Full deliverable (converted from the final report). See [README](README.md) for the executive summary.
+> Full report text. See [README](README.md) for the executive summary.
 
 
 ### III. Executive Summary
@@ -1022,7 +1022,7 @@ Frequency of MOT Controls according to their occurrence for Current Security Con
 >
 > **II. Virtual Private Network (VPN):**
 >
-> Assuming HGA’s requirements are equal to the simple class model package for applying a VPN control. If we apply the Amazon Web Services VPN attachment, the pricing typically is \$ 1000/ month which includes the annualized admin cost and service fees. package it would annually cost:
+> Assuming HGA’s requirements are equal to the simple baseline package for applying a VPN control. If we apply the Amazon Web Services VPN attachment, the pricing typically is \$ 1000/ month which includes the annualized admin cost and service fees. package it would annually cost:
 >
 > **VPN Cost = \$ 12,000/year**
 >
@@ -1734,7 +1734,7 @@ Frequency of MOT Controls according to their occurrence for Current Security Con
 
 ### XIV. Conclusion: Risk Reduction and ROI Analysis
 
-#### XIV.I Did the HGA team address all security risks based on your risk assessment for HGA?
+#### XIV.I Did the HGA team address all security risks identified in this assessment?
 
 Under my risk assessment for HGA, the team addressed the most material security risks, but it would be inaccurate to say they addressed “all” risks in a way that eliminates them. The reason is visible directly in the numbers: regardless of the chosen strategy, a meaningful level of residual risk remains. The residual totals are still high under Prevention (\$1,855,500), Response (\$1,638,600), and Mixed (\$1,838,000). That means the controls and countermeasures are working (they reduce risk), but they do not fully remove exposure across all attack paths and operational realities. In a real environment, this is normal: certain threats persist due to imperfect coverage, implementation limitations, human factors, and the fact that controls reduce likelihood/impact rather than guaranteeing prevention. So, the correct conclusion is that HGA’s work is directionally strong and risk-informed, but it still leaves residual risk that must be managed through ongoing monitoring, incident readiness, and iterative improvement.
 

@@ -1,6 +1,6 @@
-# Security Risk Analysis — Parts B–D: GitLab Inc. Risk Management Implementation Plan, Recommendations & Appendix
+# GitLab Inc.: Security Risk Management Implementation Plan, Recommendations and Appendix
 
-> Full deliverable (converted from the final report). See [README](README.md) for the executive summary.
+> Full report text. See [README](README.md) for the executive summary.
 
 ## Security Risk Management Implementation Plan of Gitlab Incorporated
 
@@ -4106,7 +4106,7 @@ ISO/IEC 27002 expands on ISO/IEC 27001 by providing detailed control guidance ac
 
 **V. Sarbanes-Oxley Act (SOX):**
 
-Sarbanes-Oxley is relevant because weaknesses in access control, change management, logging, and segregation of duties can directly affect the integrity of financial reporting and internal control over financial systems. GitLab’s assets include cash, short-term investments, and accounts receivable, so weaknesses affecting administrative access, approval chains, audit evidence, or financial-system integrity can create SOX-relevant exposure. The access-control and audit-control improvements discussed in earlier modules support stronger SOX alignment.
+Sarbanes-Oxley is relevant because weaknesses in access control, change management, logging, and segregation of duties can directly affect the integrity of financial reporting and internal control over financial systems. GitLab’s assets include cash, short-term investments, and accounts receivable, so weaknesses affecting administrative access, approval chains, audit evidence, or financial-system integrity can create SOX-relevant exposure. The access-control and audit-control improvements discussed in earlier sections support stronger SOX alignment.
 
 **VI. Gramm-Leach-Bliley Act (GLBA):**
 
@@ -4114,7 +4114,7 @@ GLBA is relevant where financial information, billing information, account-linke
 
 **VII. PCI DSS Standard:**
 
-PCI DSS is relevant because GitLab handles financially relevant systems and records, including assets tied to cash and cash equivalents and accounts receivable, and because payment-related environments require strong access control, monitoring, encryption, logging, and audit practices. The database and auditing controls identified in the assignments, including MFA, centralized logging, immutable logs, access restrictions, and backup protections, align closely with PCI DSS expectations for protecting payment-related systems and reducing the risk of unauthorized access or data compromise.
+PCI DSS is relevant because GitLab handles financially relevant systems and records, including assets tied to cash and cash equivalents and accounts receivable, and because payment-related environments require strong access control, monitoring, encryption, logging, and audit practices. The database and auditing controls identified in this plan, including MFA, centralized logging, immutable logs, access restrictions, and backup protections, align closely with PCI DSS expectations for protecting payment-related systems and reducing the risk of unauthorized access or data compromise.
 
 **VII. GDPR:**
 
@@ -5122,7 +5122,7 @@ The California Consumer Privacy Act and California Privacy Rights Act are releva
 <td><p><strong>Mirror Site / Disaster Recovery Site</strong></p></td>
 <td><p>Reduces downtime and improves resilience during major disruption, outage, or destructive attack scenarios.</p></td>
 <td><p>$10,000</p></td>
-<td><p>Azure Site Recovery is priced per protected instance; your class model used a rounded annual DR estimate. Azure lists protected-instance pricing publicly.<br />
+<td><p>Azure Site Recovery is priced per protected instance; the cost model used a rounded annual DR estimate. Azure lists protected-instance pricing publicly.<br />
 <strong><br />
 </strong><a href="https://azure.microsoft.com/en-us/pricing/details/site-recovery/">https://azure.microsoft.com/en-us/pricing/details/site-recovery/</a></p></td>
 </tr>
@@ -5259,7 +5259,7 @@ The California Consumer Privacy Act and California Privacy Rights Act are releva
 
 - Reduces prolonged outage and trust-loss risk after serious incidents.
 
-- Aligns directly with the workforce gaps identified in your NICE / workforce section.
+- Aligns directly with the workforce gaps identified in the NICE workforce section.
 
 ### C2. Total Cost & Total Risk Reduction Benefit
 
@@ -5599,7 +5599,7 @@ Based on the implementation-risk analysis across access control, network infrast
 >
 > **Additional Data, Analysis, Controls, and Policies Not Included Above**
 >
-> This appendix contains supporting material referenced throughout Parts A, B, and C but not reproduced in full in the main body of the paper to preserve readability and structure.
+> This appendix contains supporting material referenced throughout the HGA assessment, the GitLab plan and the recommendations but not reproduced in full in the main body of the report to preserve readability and structure.
 
 **A. Additional HGA Analysis Material**
 
@@ -5689,11 +5689,11 @@ Based on the implementation-risk analysis across access control, network infrast
 
 **B1. GitLab Organization Context**
 
-> GitLab Incorporated was analyzed in this plan as a remote-first DevSecOps and software-delivery company with a global customer base. The analysis consistently treated GitLab as the “company” for all modules and used a defense-in-depth architecture spanning identity, endpoint, edge, application, database, and monitoring zones.
+> GitLab Incorporated was analyzed in this plan as a remote-first DevSecOps and software-delivery company with a global customer base. The analysis consistently treated GitLab as the “company” throughout and used a defense-in-depth architecture spanning identity, endpoint, edge, application, database, and monitoring zones.
 
 **B2. GitLab Critical Asset Set Used Across Domains**
 
-> The GitLab critical assets used consistently across the module analyses were:
+> The GitLab critical assets used consistently across the analysis were:
 
 - **A1 – Cash and Cash Equivalents**
 
@@ -5957,7 +5957,7 @@ Based on the implementation-risk analysis across access control, network infrast
 
 **C. Additional Policy Material Not Included in Full in the Main Body**
 
-> The full paper referenced multiple policy drafts and policy titles across the modules. The following policy areas were developed or proposed but were not all reproduced in full in the main paper body:
+> The full paper referenced multiple policy drafts and policy titles across the plan. The following policy areas were developed or proposed but were not all reproduced in full in the main paper body:
 
 **C1. HGA Policy Areas**
 
@@ -6031,7 +6031,7 @@ These were used to support workforce recommendations for both HGA and GitLab, es
 
 **E. Additional Supporting Note for Appendix 2**
 
-Appendix 2 is intended to preserve the analytical logic behind the paper without overloading the main report body. It therefore functions as a supporting repository for extended control mappings, policy references, background assumptions, workbook-supported analysis, and supplementary organizational detail derived from the uploaded modules and HGA support materials.
+Appendix 2 is intended to preserve the analytical logic behind the report without overloading the main report body. It therefore functions as a supporting repository for extended control mappings, policy references, background assumptions, workbook-supported analysis, and supplementary organizational detail derived from the GitLab and HGA working models.
 
 ### Appendix B — GitLab network topology
 
