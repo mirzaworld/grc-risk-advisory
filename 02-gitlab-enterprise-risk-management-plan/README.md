@@ -78,7 +78,7 @@ GitLab's value sits in source code, CI/CD pipelines, customer trust and about **
 - **GDPR / CCPA-CPRA:** global customer and employee personal data; California headquarters.
 
 ## Executive briefing deck (12 slides)
-I compressed the class paper into a 10-minute executive briefing (final version, April 2026):
+I compressed the full report into a 10-minute executive briefing (final version, April 2026):
 
 | # | Slide | Message |
 |---|---|---|

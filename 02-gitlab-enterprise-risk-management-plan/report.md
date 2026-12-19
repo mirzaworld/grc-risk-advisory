@@ -1,6 +1,6 @@
 # Security Risk Analysis — Parts B–D: GitLab Inc. Risk Management Implementation Plan, Recommendations & Appendix
 
-> Full deliverable (converted from the final class paper). See [README](README.md) for the executive summary.
+> Full deliverable (converted from the final report). See [README](README.md) for the executive summary.
 
 ## Security Risk Management Implementation Plan of Gitlab Incorporated
 

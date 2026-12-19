@@ -1,6 +1,6 @@
 # Security Risk Analysis: Hypothetical Government Agency (HGA)
 
-> Full deliverable (converted from the final class paper). See [README](README.md) for the executive summary.
+> Full deliverable (converted from the final report). See [README](README.md) for the executive summary.
 
 
 ### III. Executive Summary
