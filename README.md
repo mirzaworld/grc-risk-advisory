@@ -1,5 +1,5 @@
 # GRC & Risk Advisory Portfolio
-Client-style governance, risk and compliance deliverables: quantitative risk assessments, board-level root cause analyses, regulatory control mappings, an ITGC access-review audit and a regulator-grounded cloud-breach brief, written to the standard of a Big-4 risk advisory engagement.
+Governance, risk and compliance deliverables: quantitative risk assessments, board-level root cause analyses, regulatory control mappings, an ITGC access-review audit and a regulator-grounded cloud-breach brief, each with findings, evidence and recommendations.
 
 **Author:** Mirza Saad Ali Baig
 
